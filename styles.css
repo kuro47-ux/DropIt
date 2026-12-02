@@ -1,0 +1,1257 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap');
+
+/* Base CSS reset. */
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; border-width: 0; border-style: solid; border-color: #e5e7eb; }
+html { line-height: 1.5; -webkit-text-size-adjust: 100%; tab-size: 4; scroll-behavior: smooth; }
+body { min-height: 100vh; font-family: 'Inter', sans-serif; line-height: inherit; overflow-x: hidden; }
+h1, h2, h3, p { font-size: inherit; font-weight: inherit; }
+img, svg { display: block; vertical-align: middle; }
+img { max-width: 100%; height: auto; }
+button, input { font: inherit; letter-spacing: inherit; color: inherit; margin: 0; }
+button { cursor: pointer; }
+
+
+/* 01. site-body */
+.site-body {
+    background-color: #f9fafb;
+    color: #1f2937;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* 02. hero */
+.hero {
+    position: relative;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    background-color: #ffffff;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+/* 03. hero-glow */
+.hero-glow {
+    position: absolute;
+    top: 2.5rem;
+    left: 2.5rem;
+    width: 30rem;
+    height: 30rem;
+    background-color: #dcfce7;
+    border-radius: 9999px;
+    mix-blend-mode: multiply;
+    filter: blur(64px);
+    opacity: 0.6;
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* 04. hero-glow-warm */
+.hero-glow-warm {
+    position: absolute;
+    bottom: 2.5rem;
+    right: 2.5rem;
+    width: 30rem;
+    height: 30rem;
+    background-color: #fef9c3;
+    border-radius: 9999px;
+    mix-blend-mode: multiply;
+    filter: blur(64px);
+    opacity: 0.6;
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+/* 05. hero-content */
+.hero-content {
+    position: relative;
+    z-index: 10;
+    text-align: center;
+    max-width: 56rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 06. project-badge */
+.project-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    padding-top: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-radius: 9999px;
+    background-color: #111827;
+    color: #ffffff;
+    font-weight: 500;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+/* 07. hero-title */
+.hero-title {
+    font-size: 4.5rem;
+    line-height: 1;
+    font-weight: 800;
+    color: #052e16;
+    letter-spacing: -0.05em;
+    margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+.hero-title {
+    font-size: 8rem;
+    line-height: 1;
+}
+}
+
+/* 08. hero-title-accent */
+.hero-title-accent {
+    background-image: linear-gradient(to right, #4ade80, #16a34a);
+    color: transparent;
+    background-clip: text;
+    -webkit-background-clip: text;
+}
+
+/* 09. scroll-cue */
+.scroll-cue {
+    margin-top: 4rem;
+    animation: bounce 1s infinite;
+    color: #86efac;
+}
+
+/* 10. scroll-icon */
+.scroll-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 11. toc-section */
+.toc-section {
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    background-color: #e8f5e9;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    border-top-width: 1px;
+    border-bottom-width: 1px;
+    border-color: #dcfce7;
+}
+
+/* 12. toc-container */
+.toc-container {
+    max-width: 56rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 13. toc-card */
+.toc-card {
+    background-color: #ffffff;
+    padding: 3rem;
+    border-radius: 3rem;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    position: relative;
+}
+
+/* 14. toc-title */
+.toc-title {
+    position: absolute;
+    top: -2rem;
+    left: 3rem;
+    background-color: #22c55e;
+    color: #ffffff;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    border-radius: 9999px;
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* 15. toc-list */
+.toc-list {
+    margin-top: 2rem;
+    color: #4b5563;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    border-left-width: 4px;
+    border-color: #bbf7d0;
+    padding-left: 2rem;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
+}
+
+.toc-list > :not(:first-child) { margin-top: 1rem; }
+
+/* 16. toc-item */
+.toc-item {
+    transition-property: color, background-color, border-color, text-decoration-color, fill, stroke;
+    transition-duration: 150ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+    cursor: pointer;
+}
+
+.toc-item:hover {
+    color: #16a34a;
+}
+
+/* 17. intro-section */
+.intro-section {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    background-color: #111827;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    color: #ffffff;
+    overflow: hidden;
+    position: relative;
+}
+
+/* 18. intro-ring */
+.intro-ring {
+    position: absolute;
+    right: -10%;
+    top: 25%;
+    width: 24rem;
+    height: 24rem;
+    border-width: 40px;
+    border-color: #1f2937;
+    border-radius: 9999px;
+    opacity: 0.5;
+}
+
+/* 19. intro-container */
+.intro-container {
+    max-width: 72rem;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+    z-index: 10;
+}
+
+@media (min-width: 768px) {
+.intro-container {
+    flex-direction: row;
+}
+}
+
+/* 20. intro-title-wrap */
+.intro-title-wrap {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+.intro-title-wrap {
+    width: 33.333333%;
+}
+}
+
+/* 21. intro-title */
+.intro-title {
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 700;
+    color: #4ade80;
+    margin-bottom: 1.5rem;
+}
+
+@media (min-width: 768px) {
+.intro-title {
+    font-size: 4.5rem;
+    line-height: 1;
+}
+}
+
+/* 22. intro-card */
+.intro-card {
+    width: 100%;
+    background-color: #1f2937;
+    padding: 2.5rem;
+    border-radius: 1.5rem;
+    border-width: 1px;
+    border-color: #374151;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+}
+
+@media (min-width: 768px) {
+.intro-card {
+    width: 66.666667%;
+}
+}
+
+/* 23. intro-copy */
+.intro-copy {
+    font-size: 1.25rem;
+    line-height: 1.625;
+    color: #d1d5db;
+}
+
+/* 24. energy-section */
+.energy-section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    background-color: #ffffff;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    border-top-width: 1px;
+    border-color: #f3f4f6;
+}
+
+/* 25. wide-container */
+.wide-container {
+    max-width: 72rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 26. energy-heading */
+.energy-heading {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+/* 27. section-title */
+.section-title {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+    font-weight: 700;
+    color: #111827;
+}
+
+/* 28. energy-card */
+.energy-card {
+    background-color: #f9fafb;
+    padding: 1.5rem;
+    border-radius: 3rem;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    border-width: 1px;
+    border-color: #e5e7eb;
+    display: flex;
+    justify-content: center;
+}
+
+@media (min-width: 768px) {
+.energy-card {
+    padding: 3rem;
+}
+}
+
+/* 29. energy-image */
+.energy-image {
+    max-width: 100%;
+    height: auto;
+    border-radius: 0.75rem;
+}
+
+/* 30. components-section */
+.components-section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    background-color: #ffffff;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+/* 31. components-heading */
+.components-heading {
+    text-align: center;
+    margin-bottom: 5rem;
+}
+
+/* 32. components-title */
+.components-title {
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 1.5rem;
+}
+
+/* 33. section-accent */
+.section-accent {
+    background-image: linear-gradient(to right, #4ade80, #facc15);
+    width: 8rem;
+    height: 0.5rem;
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 9999px;
+}
+
+/* 34. component-grid */
+.component-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 2.5rem;
+}
+
+@media (min-width: 768px) {
+.component-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+}
+
+@media (min-width: 1024px) {
+.component-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+}
+
+/* 35. component-card */
+.component-card {
+    background-color: #f9fafb;
+    border-radius: 2rem;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    border-width: 1px;
+    border-color: #f3f4f6;
+    transition-property: transform;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.component-card:hover {
+    transform: translateY(-0.5rem);
+}
+
+/* 36. component-image-frame */
+.component-image-frame {
+    height: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    border-radius: 1rem;
+    margin-bottom: 1.5rem;
+    padding: 1rem;
+    box-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+}
+
+/* 37. component-image */
+.component-image {
+    max-height: 100%;
+    object-fit: contain;
+}
+
+/* 38. component-title */
+.component-title {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+    color: #1f2937;
+    margin-bottom: 0.75rem;
+}
+
+/* 39. component-description */
+.component-description {
+    color: #6b7280;
+}
+
+/* 40. component-card-delay-100 */
+.component-card-delay-100 {
+    background-color: #f9fafb;
+    border-radius: 2rem;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    border-width: 1px;
+    border-color: #f3f4f6;
+    transition-property: transform;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.component-card-delay-100:hover {
+    transform: translateY(-0.5rem);
+}
+
+/* 41. component-card-delay-200 */
+.component-card-delay-200 {
+    background-color: #f9fafb;
+    border-radius: 2rem;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    border-width: 1px;
+    border-color: #f3f4f6;
+    transition-property: transform;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.component-card-delay-200:hover {
+    transform: translateY(-0.5rem);
+}
+
+/* 42. component-card-centered */
+.component-card-centered {
+    background-color: #f9fafb;
+    border-radius: 2rem;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    border-width: 1px;
+    border-color: #f3f4f6;
+    transition-property: transform;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+@media (min-width: 1024px) {
+.component-card-centered {
+    grid-column-start: 2;
+}
+}
+
+.component-card-centered:hover {
+    transform: translateY(-0.5rem);
+}
+
+/* 43. component-card-delay-400 */
+.component-card-delay-400 {
+    background-color: #f9fafb;
+    border-radius: 2rem;
+    padding: 2rem;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+    border-width: 1px;
+    border-color: #f3f4f6;
+    transition-property: transform;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.component-card-delay-400:hover {
+    transform: translateY(-0.5rem);
+}
+
+/* 44. issue-section */
+.issue-section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    background-color: #f9fafb;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    overflow: hidden;
+}
+
+/* 45. issue-container */
+.issue-container {
+    max-width: 64rem;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 4rem;
+}
+
+/* 46. problem-card */
+.problem-card {
+    background-color: #fef2f2;
+    padding: 3rem;
+    border-radius: 2rem;
+    border-width: 1px;
+    border-color: #fee2e2;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    position: relative;
+}
+
+@media (min-width: 768px) {
+.problem-card {
+    width: 80%;
+}
+}
+
+/* 47. problem-badge */
+.problem-badge {
+    position: absolute;
+    top: -1.5rem;
+    left: -1.5rem;
+    background-color: #ef4444;
+    color: #ffffff;
+    width: 3.5rem;
+    height: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    font-weight: 700;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* 48. problem-title */
+.problem-title {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+    font-weight: 800;
+    color: #7f1d1d;
+    margin-bottom: 1.5rem;
+}
+
+/* 49. problem-copy */
+.problem-copy {
+    font-size: 1.25rem;
+    line-height: 1.625;
+    color: rgba(153, 27, 27, 0.8);
+}
+
+/* 50. solution-card */
+.solution-card {
+    background-color: #dcfce7;
+    padding: 3rem;
+    border-radius: 2rem;
+    border-width: 1px;
+    border-color: #bbf7d0;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    position: relative;
+    align-self: flex-end;
+}
+
+@media (min-width: 768px) {
+.solution-card {
+    width: 80%;
+}
+}
+
+/* 51. solution-badge */
+.solution-badge {
+    position: absolute;
+    top: -1.5rem;
+    right: -1.5rem;
+    background-color: #22c55e;
+    color: #ffffff;
+    width: 3.5rem;
+    height: 3.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 9999px;
+    font-size: 1.875rem;
+    line-height: 2.25rem;
+    font-weight: 700;
+    box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+}
+
+/* 52. solution-title */
+.solution-title {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+    font-weight: 800;
+    color: #14532d;
+    margin-bottom: 1.5rem;
+}
+
+/* 53. solution-copy */
+.solution-copy {
+    font-size: 1.25rem;
+    line-height: 1.625;
+    color: rgba(22, 101, 52, 0.8);
+}
+
+/* 54. flow-section */
+.flow-section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    background-color: #fefce8;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+/* 55. flow-container */
+.flow-container {
+    max-width: 80rem;
+    margin-left: auto;
+    margin-right: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4rem;
+}
+
+@media (min-width: 768px) {
+.flow-container {
+    flex-direction: row;
+}
+}
+
+/* 56. flow-copy */
+.flow-copy {
+    width: 100%;
+}
+
+@media (min-width: 768px) {
+.flow-copy {
+    width: 50%;
+}
+}
+
+/* 57. flow-title */
+.flow-title {
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 2rem;
+}
+
+/* 58. flow-note */
+.flow-note {
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 2rem;
+    border-radius: 1.5rem;
+    box-shadow: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+    border-width: 1px;
+    border-color: #fef08a;
+}
+
+/* 59. flow-copy-text */
+.flow-copy-text {
+    font-size: 1.25rem;
+    line-height: 1.625;
+    color: #374151;
+}
+
+/* 60. flow-image-wrap */
+.flow-image-wrap {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+@media (min-width: 768px) {
+.flow-image-wrap {
+    width: 50%;
+}
+}
+
+/* 61. flow-image-card */
+.flow-image-card {
+    background-color: #ffffff;
+    padding: 1rem;
+    border-radius: 2rem;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    transform: rotate(2deg);
+    transition-property: transform;
+    transition-duration: 500ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.flow-image-card:hover {
+    transform: rotate(0deg);
+}
+
+/* 62. flow-image */
+.flow-image {
+    max-height: 700px;
+    width: auto;
+    border-radius: 0.75rem;
+}
+
+/* 63. simulator-section */
+.simulator-section {
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    background-color: #111827;
+    color: #ffffff;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+}
+
+/* 64. simulator-container */
+.simulator-container {
+    max-width: 64rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 65. simulator-heading */
+.simulator-heading {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+/* 66. simulator-title */
+.simulator-title {
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+}
+
+/* 67. simulator-card */
+.simulator-card {
+    background-color: #1f2937;
+    border-radius: 3rem;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    padding: 2rem;
+    border-width: 1px;
+    border-color: #374151;
+}
+
+@media (min-width: 768px) {
+.simulator-card {
+    padding: 3rem;
+}
+}
+
+/* 68. simulator-grid */
+.simulator-grid {
+    display: grid;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 3rem;
+}
+
+@media (min-width: 768px) {
+.simulator-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+}
+
+/* 69. simulator-inputs */
+.simulator-inputs {
+    background-color: #111827;
+    padding: 2rem;
+    border-radius: 2rem;
+    border-width: 1px;
+    border-color: #374151;
+    box-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+}
+
+.simulator-inputs > :not(:first-child) { margin-top: 2rem; }
+
+/* 70. simulator-input-title */
+.simulator-input-title {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+    color: #60a5fa;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    border-bottom-width: 1px;
+    border-color: #374151;
+    padding-bottom: 1rem;
+}
+
+/* 71. simulator-icon */
+.simulator-icon {
+    width: 2rem;
+    height: 2rem;
+}
+
+/* 72. simulator-control-row */
+.simulator-control-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #1f2937;
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+/* 73. simulator-control-label */
+.simulator-control-label {
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* 74. simulator-status */
+.simulator-status {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: #9ca3af;
+}
+
+/* 75. switch-toggle */
+
+
+/* 76. slider-round */
+
+
+/* 77. simulator-control-card */
+.simulator-control-card {
+    background-color: #1f2937;
+    padding: 1.5rem;
+    border-radius: 1rem;
+}
+
+/* 78. simulator-control-header */
+.simulator-control-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 1.5rem;
+}
+
+/* 79. humidity-value */
+.humidity-value {
+    background-color: rgba(59, 130, 246, 0.2);
+    color: #60a5fa;
+    font-size: 1.125rem;
+    line-height: 1.75rem;
+    font-weight: 700;
+    padding-left: 0.75rem;
+    padding-right: 0.75rem;
+    padding-top: 0.25rem;
+    padding-bottom: 0.25rem;
+    border-radius: 0.5rem;
+    border-width: 1px;
+    border-color: rgba(59, 130, 246, 0.3);
+}
+
+/* 80. humidity-range */
+.humidity-range {
+    width: 100%;
+    height: 0.75rem;
+    background-color: #374151;
+    border-radius: 0.5rem;
+    appearance: none;
+    cursor: pointer;
+    accent-color: #3b82f6;
+}
+
+/* 81. humidity-labels */
+.humidity-labels {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    color: #6b7280;
+    margin-top: 0.75rem;
+    font-weight: 500;
+}
+
+/* 82. humidity-threshold */
+.humidity-threshold {
+    color: #f87171;
+}
+
+/* 83. simulator-outputs */
+.simulator-outputs {
+    background-color: #1f2937;
+    padding: 2rem;
+    border-radius: 2rem;
+    border-width: 1px;
+    border-color: #4b5563;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+}
+
+.simulator-outputs > :not(:first-child) { margin-top: 2rem; }
+
+/* 84. simulator-output-title */
+.simulator-output-title {
+    font-size: 1.5rem;
+    line-height: 2rem;
+    font-weight: 700;
+    color: #4ade80;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    border-bottom-width: 1px;
+    border-color: #374151;
+    padding-bottom: 1rem;
+}
+
+/* 85. oled-title */
+.oled-title {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 700;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 0.75rem;
+}
+
+/* 86. oled-screen */
+.oled-screen {
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    border-width: 4px;
+    border-color: #111827;
+    box-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+}
+
+/* 87. oled-row */
+.oled-row {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+}
+
+/* 88. oled-pump-row */
+.oled-pump-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1rem;
+    padding-top: 1rem;
+    border-top-width: 1px;
+    border-color: rgba(20, 83, 45, 0.5);
+}
+
+/* 89. oled-pump */
+.oled-pump {
+    color: #14532d;
+    opacity: 0.5;
+}
+
+/* 90. simulator-led */
+.simulator-led {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #111827;
+    padding: 2rem;
+    border-radius: 1rem;
+    border-width: 1px;
+    border-color: #374151;
+}
+
+/* 91. simulator-led-title */
+.simulator-led-title {
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-weight: 700;
+    color: #9ca3af;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    margin-bottom: 1.5rem;
+}
+
+/* 92. sim-led */
+.sim-led {
+    width: 6rem;
+    height: 6rem;
+    border-radius: 9999px;
+    background-color: #374151;
+    border-width: 4px;
+    border-color: #4b5563;
+    box-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05);
+    transition-property: all;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* 93. sim-led-message */
+.sim-led-message {
+    margin-top: 1.5rem;
+    font-size: 1.25rem;
+    line-height: 1.75rem;
+    font-weight: 700;
+    color: #6b7280;
+}
+
+/* 94. code-container */
+.code-container {
+    max-width: 56rem;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* 95. code-title */
+.code-title {
+    font-size: 2.25rem;
+    line-height: 2.5rem;
+    font-weight: 700;
+    color: #111827;
+    margin-bottom: 2.5rem;
+}
+
+/* 96. code-window */
+.code-window {
+    background-color: #1e1e1e;
+    border-radius: 1rem;
+    box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+    overflow: hidden;
+    border-width: 1px;
+    border-color: #d1d5db;
+    transition-property: transform;
+    transition-duration: 300ms;
+    transition-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.code-window:hover {
+    transform: scale(1.02);
+}
+
+/* 97. code-window-header */
+.code-window-header {
+    background-color: #2d2d2d;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border-bottom-width: 1px;
+    border-color: #1f2937;
+}
+
+/* 98. code-dot-red */
+.code-dot-red {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 9999px;
+    background-color: #ef4444;
+}
+
+/* 99. code-dot-yellow */
+.code-dot-yellow {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 9999px;
+    background-color: #eab308;
+}
+
+/* 100. code-dot-green */
+.code-dot-green {
+    width: 0.75rem;
+    height: 0.75rem;
+    border-radius: 9999px;
+    background-color: #22c55e;
+}
+
+/* 101. code-file-name */
+.code-file-name {
+    margin-left: 1rem;
+    color: #9ca3af;
+    font-size: 0.875rem;
+    line-height: 1.25rem;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+/* 102. code-content */
+.code-content {
+    padding: 2rem;
+    color: #4ade80;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 0.875rem;
+    line-height: 1.625;
+    white-space: pre-wrap;
+    overflow-x: auto;
+}
+
+/* 103. conclusion-section */
+.conclusion-section {
+    background-image: linear-gradient(to bottom, #ffffff, #e8f5e9);
+    padding-top: 8rem;
+    padding-bottom: 8rem;
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    border-top-width: 1px;
+    border-color: #f0fdf4;
+}
+
+/* 104. conclusion-container */
+.conclusion-container {
+    max-width: 56rem;
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
+}
+
+/* 105. conclusion-title */
+.conclusion-title {
+    font-size: 3rem;
+    line-height: 1;
+    font-weight: 800;
+    color: #14532d;
+    margin-bottom: 2.5rem;
+}
+
+/* 106. conclusion-card */
+.conclusion-card {
+    background-color: #ffffff;
+    padding: 3rem;
+    border-radius: 3rem;
+    box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+    border-width: 1px;
+    border-color: #dcfce7;
+}
+
+/* 107. conclusion-copy */
+.conclusion-copy {
+    font-size: 1.5rem;
+    line-height: 1.625;
+    color: #4b5563;
+    font-weight: 300;
+}
+
+/* 108. trou */
+
+
+::selection {
+    background-color: #bbf7d0;
+    color: #14532d;
+}
+
+/* Animations d'apparition au défilement. */
+.observe-me { will-change: opacity, transform; }
+.anim-fade-up { opacity: 0; transform: translateY(50px); transition: opacity 0.8s ease-out, transform 0.8s ease-out; }
+.anim-slide-left { opacity: 0; transform: translateX(-100px); transition: opacity 1s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+.anim-slide-right { opacity: 0; transform: translateX(100px); transition: opacity 1s cubic-bezier(0.25, 0.46, 0.45, 0.94), transform 1s cubic-bezier(0.25, 0.46, 0.45, 0.94); }
+.anim-zoom-in { opacity: 0; transform: scale(0.85); transition: opacity 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275), transform 0.8s cubic-bezier(0.175, 0.885, 0.32, 1.275); }
+.is-visible { opacity: 1 !important; transform: translate(0, 0) scale(1) !important; }
+.delay-100 { transition-delay: 100ms; }
+.delay-200 { transition-delay: 200ms; }
+.delay-300 { transition-delay: 300ms; }
+.delay-400 { transition-delay: 400ms; }
+
+/* Éléments animés du hero et états de simulation. */
+.hero-glow { animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+.hero-glow-warm { animation-delay: 2s; }
+.scroll-cue { animation: bounce 1s infinite; }
+.simulator-status { font-size: 0.875rem; line-height: 1.25rem; color: #9ca3af; }
+.simulator-status-active { color: #4ade80; font-weight: 700; }
+.sim-led { width: 6rem; height: 6rem; border-radius: 9999px; border: 4px solid #4b5563; background-color: #374151; box-shadow: inset 0 2px 4px 0 rgb(0 0 0 / 0.05); transition: all 300ms cubic-bezier(0.4, 0, 0.2, 1); }
+.sim-led-on { border-color: #bbf7d0; background-color: #4ade80; box-shadow: 0 0 40px 15px rgba(74, 222, 128, 0.4); }
+.sim-led-message { margin-top: 1.5rem; font-size: 1.25rem; line-height: 1.75rem; font-weight: 700; }
+.sim-led-message-off { color: #6b7280; }
+.sim-led-message-active { color: #4ade80; animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+
+.oled-pump-active { color: #ffffff; opacity: 1; animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite; }
+
+/* Interrupteur et écran OLED du simulateur. */
+.switch-toggle { position: relative; display: inline-block; width: 60px; height: 34px; }
+.switch-toggle input { opacity: 0; width: 0; height: 0; }
+.slider-round { position: absolute; cursor: pointer; top: 0; left: 0; right: 0; bottom: 0; background-color: #d1d5db; transition: 0.4s; border-radius: 34px; }
+.slider-round::before { position: absolute; content: ""; height: 26px; width: 26px; left: 4px; bottom: 4px; background-color: #ffffff; transition: 0.4s; border-radius: 50%; }
+.switch-toggle input:checked + .slider-round { background-color: #22c55e; }
+.switch-toggle input:checked + .slider-round::before { transform: translateX(26px); }
+.oled-screen { background-color: #111111; color: #4ade80; font-family: 'Courier New', Courier, monospace; text-shadow: 0 0 5px rgba(74, 222, 128, 0.5); }
+.trou { padding: 20px; }
+
+@keyframes pulse { 50% { opacity: 0.5; } }
+@keyframes bounce {
+    0%, 100% { transform: translateY(-25%); animation-timing-function: cubic-bezier(0.8, 0, 1, 1); }
+    50% { transform: translateY(0); animation-timing-function: cubic-bezier(0, 0, 0.2, 1); }
+}
+
+
+
+/* Détails visuels et survols. */
+.toc-list { border-left-width: 4px; }
+.simulator-icon { width: 2rem; height: 2rem; }
+.component-card:hover, .component-card-delay-100:hover, .component-card-delay-200:hover, .component-card-centered:hover, .component-card-delay-400:hover { transform: translateY(-0.5rem); }
+.flow-image-card:hover { transform: rotate(0deg); }
+.code-window:hover { transform: scale(1.02); }
